@@ -17,3 +17,4 @@ Pull requests welcome!
 | [TPU Research Cloud](https://sites.research.google/trc/about/) | 1000+ TPU compute cluster | Google Research |
 | [Nvidia Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) | Misc Nvidia resources (cloud, hardware, software, and models) | Nvidia |
 | [Hillclimb Residency](https://www.hillclimb.com/residency) | $5,000 in compute in exchange for real-time research data | Hillclimb |
+| [Templar Community Grants](https://www.tplr.ai/grants) | Up to $20,000 Templar Compute credits | Templar |
